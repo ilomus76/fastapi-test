@@ -1,3 +1,5 @@
+# git status 로 했을때 나오는 파일중 확인해서 올리면 도움이 됨. 
+
 __pycache__/
 venv/
 .env 

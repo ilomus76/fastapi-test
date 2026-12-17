@@ -48,4 +48,12 @@ def read_api():
 # python -m pip list
 # python -m pip freeze > requirements.txt 
 
+# git add . 
+# git commit -m initial 
+# git config --global user.email 
+# git config --global user.name
+# git remote add origin 주소 
+# git push 
+# git push -u origin main 
+
 
